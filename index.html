@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Central de Simulados MG</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand-mark">MG</div>
+    <div><strong>CENTRAL DE SIMULADOS</strong><small>Preparação • Polícia Penal MG e PCMG</small></div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <span class="eyebrow">SUA PLATAFORMA DE ESTUDOS</span>
+      <h1>Treine. Responda. Evolua.</h1>
+      <p>Simulados com correção automática, gabarito comentado e acompanhamento do seu desempenho.</p>
+    </section>
+
+    <section id="setup" class="panel">
+      <h2>Montar meu simulado</h2>
+      <label for="career">Concurso</label>
+      <select id="career">
+        <option value="ppmg">Polícia Penal MG</option>
+        <option value="pcmg">Polícia Civil MG</option>
+        <option value="comum">Matérias comuns</option>
+      </select>
+      <label for="subject">Matéria</label>
+      <select id="subject"><option value="all">Todas as matérias</option></select>
+      <div class="two">
+        <div><label for="amount">Quantidade de questões</label>
+          <select id="amount"><option>10</option><option>20</option><option>30</option><option>50</option><option>100</option><option value="all">Todas disponíveis</option></select>
+        </div>
+        <div><label for="duration">Tempo</label>
+          <select id="duration"><option value="0">Sem limite</option><option value="30">30 minutos</option><option value="60">1 hora</option><option value="120">2 horas</option><option value="240">4 horas</option></select>
+        </div>
+      </div>
+      <p id="available" class="muted">Carregando banco de questões…</p>
+      <button id="start" class="primary" disabled>Iniciar simulado</button>
+      <p class="tiny">Seu progresso fica salvo neste aparelho durante o simulado.</p>
+    </section>
+
+    <section id="quiz" class="panel hidden">
+      <div class="quiz-head"><span id="progress">Questão 1</span><strong id="timer">Sem limite</strong></div>
+      <div class="bar"><span id="barfill"></span></div>
+      <div class="question-meta" id="qmeta"></div>
+      <h2 id="question"></h2>
+      <div id="options" class="options"></div>
+      <div class="nav"><button id="prev" class="secondary">← Anterior</button><button id="next" class="primary">Próxima →</button></div>
+      <button id="finish" class="finish">Finalizar e corrigir</button>
+    </section>
+
+    <section id="result" class="panel hidden">
+      <span class="eyebrow">SIMULADO FINALIZADO</span>
+      <h2>Seu resultado</h2>
+      <div class="score" id="score"></div>
+      <div class="stats"><div><b id="correct">0</b><small>Acertos</small></div><div><b id="wrong">0</b><small>Erros</small></div><div><b id="percent">0%</b><small>Aproveitamento</small></div></div>
+      <h3>Correção comentada</h3>
+      <div id="review"></div>
+      <button id="again" class="primary">Voltar ao início</button>
+    </section>
+    <footer>Central de Simulados MG • Projeto independente de estudos. Não possui vínculo com órgãos oficiais.</footer>
+  </main>
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
